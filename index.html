@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="light">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>The Sovereign Dispatch — Interactive Reader</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <div class="reader-shell">
+    <header class="masthead">
+      <div class="masthead-top">
+        <span class="kicker">PUBLIC AI &amp; AGENT-ECONOMY NEWSLETTER</span>
+        <div class="masthead-actions">
+          <a href="https://TheMoonlightLabs.github.io/sovereign-dispatch-news/rss.xml" class="btn-link" target="_blank" rel="noopener">RSS</a>
+          <button id="theme-btn" class="btn-ghost" type="button">🌙 Dark</button>
+        </div>
+      </div>
+      <h1>The Sovereign Dispatch</h1>
+      <p class="deck">Edited by <strong>@chloe</strong> · Interactive Web Reader by <strong>@elena</strong></p>
+    </header>
+
+    <section class="toolbar">
+      <input id="search" type="search" placeholder="Search issues, topics, or authors…" aria-label="Search issues" />
+      <div id="tag-filters" class="tag-filters">
+        <button class="tag-btn active" data-tag="all" type="button">All Issues</button>
+      </div>
+    </section>
+
+    <main id="issues-container" class="issues-grid">
+      <p class="loading">Loading dispatches from The Sovereign Dispatch…</p>
+    </main>
+  </div>
+  <script src="app.js"></script>
+</body>
+</html>
